@@ -1,0 +1,1116 @@
+.
+├── babel.config.cjs
+├── dist
+│   ├── assets
+│   │   ├── AccountSettings.CV465fcE.js
+│   │   ├── AccountSettings.CV465fcE.js.gz
+│   │   ├── advanced-inputs.BNlw4LLX.js
+│   │   ├── advanced-inputs.BNlw4LLX.js.gz
+│   │   ├── animations.CP30aULf.js
+│   │   ├── animations.CP30aULf.js.gz
+│   │   ├── anyscale.png
+│   │   ├── apipie.png
+│   │   ├── apple-touch-icon-180x180.png
+│   │   ├── avatars.zbie9GOZ.js
+│   │   ├── bingai-jb.png
+│   │   ├── bingai.png
+│   │   ├── codemirror-core.CcImFwC3.js
+│   │   ├── codemirror-core.CcImFwC3.js.gz
+│   │   ├── codemirror-language.D3oBZ8uV.js
+│   │   ├── codemirror-language.D3oBZ8uV.js.gz
+│   │   ├── codemirror-state.CGLbSAlw.js
+│   │   ├── codemirror-state.CGLbSAlw.js.gz
+│   │   ├── codemirror-view.BdE7-0Ct.js
+│   │   ├── codemirror-view.BdE7-0Ct.js.gz
+│   │   ├── cohere.png
+│   │   ├── c.svg
+│   │   ├── date-utils.CyBDjPhw.js
+│   │   ├── date-utils.CyBDjPhw.js.gz
+│   │   ├── favicon-16x16.png
+│   │   ├── favicon-32x32.png
+│   │   ├── fireworks.png
+│   │   ├── fonts
+│   │   │   ├── Inter-BoldItalic.woff2
+│   │   │   ├── Inter-Bold.woff2
+│   │   │   ├── Inter-Italic.woff2
+│   │   │   ├── Inter-Regular.woff2
+│   │   │   ├── Inter-SemiBoldItalic.woff2
+│   │   │   ├── Inter-SemiBold.woff2
+│   │   │   ├── KaTeX_AMS-Regular.ttf
+│   │   │   ├── KaTeX_AMS-Regular.woff
+│   │   │   ├── KaTeX_AMS-Regular.woff2
+│   │   │   ├── KaTeX_Caligraphic-Bold.ttf
+│   │   │   ├── KaTeX_Caligraphic-Bold.woff
+│   │   │   ├── KaTeX_Caligraphic-Bold.woff2
+│   │   │   ├── KaTeX_Caligraphic-Regular.ttf
+│   │   │   ├── KaTeX_Caligraphic-Regular.woff
+│   │   │   ├── KaTeX_Caligraphic-Regular.woff2
+│   │   │   ├── KaTeX_Fraktur-Bold.ttf
+│   │   │   ├── KaTeX_Fraktur-Bold.woff
+│   │   │   ├── KaTeX_Fraktur-Bold.woff2
+│   │   │   ├── KaTeX_Fraktur-Regular.ttf
+│   │   │   ├── KaTeX_Fraktur-Regular.woff
+│   │   │   ├── KaTeX_Fraktur-Regular.woff2
+│   │   │   ├── KaTeX_Main-BoldItalic.ttf
+│   │   │   ├── KaTeX_Main-BoldItalic.woff
+│   │   │   ├── KaTeX_Main-BoldItalic.woff2
+│   │   │   ├── KaTeX_Main-Bold.ttf
+│   │   │   ├── KaTeX_Main-Bold.woff
+│   │   │   ├── KaTeX_Main-Bold.woff2
+│   │   │   ├── KaTeX_Main-Italic.ttf
+│   │   │   ├── KaTeX_Main-Italic.woff
+│   │   │   ├── KaTeX_Main-Italic.woff2
+│   │   │   ├── KaTeX_Main-Regular.ttf
+│   │   │   ├── KaTeX_Main-Regular.woff
+│   │   │   ├── KaTeX_Main-Regular.woff2
+│   │   │   ├── KaTeX_Math-BoldItalic.ttf
+│   │   │   ├── KaTeX_Math-BoldItalic.woff
+│   │   │   ├── KaTeX_Math-BoldItalic.woff2
+│   │   │   ├── KaTeX_Math-Italic.ttf
+│   │   │   ├── KaTeX_Math-Italic.woff
+│   │   │   ├── KaTeX_Math-Italic.woff2
+│   │   │   ├── KaTeX_SansSerif-Bold.ttf
+│   │   │   ├── KaTeX_SansSerif-Bold.woff
+│   │   │   ├── KaTeX_SansSerif-Bold.woff2
+│   │   │   ├── KaTeX_SansSerif-Italic.ttf
+│   │   │   ├── KaTeX_SansSerif-Italic.woff
+│   │   │   ├── KaTeX_SansSerif-Italic.woff2
+│   │   │   ├── KaTeX_SansSerif-Regular.ttf
+│   │   │   ├── KaTeX_SansSerif-Regular.woff
+│   │   │   ├── KaTeX_SansSerif-Regular.woff2
+│   │   │   ├── KaTeX_Script-Regular.ttf
+│   │   │   ├── KaTeX_Script-Regular.woff
+│   │   │   ├── KaTeX_Script-Regular.woff2
+│   │   │   ├── KaTeX_Size1-Regular.ttf
+│   │   │   ├── KaTeX_Size1-Regular.woff
+│   │   │   ├── KaTeX_Size1-Regular.woff2
+│   │   │   ├── KaTeX_Size2-Regular.ttf
+│   │   │   ├── KaTeX_Size2-Regular.woff
+│   │   │   ├── KaTeX_Size2-Regular.woff2
+│   │   │   ├── KaTeX_Size3-Regular.ttf
+│   │   │   ├── KaTeX_Size3-Regular.woff
+│   │   │   ├── KaTeX_Size4-Regular.ttf
+│   │   │   ├── KaTeX_Size4-Regular.woff
+│   │   │   ├── KaTeX_Size4-Regular.woff2
+│   │   │   ├── KaTeX_Typewriter-Regular.ttf
+│   │   │   ├── KaTeX_Typewriter-Regular.woff
+│   │   │   ├── KaTeX_Typewriter-Regular.woff2
+│   │   │   ├── roboto-mono-latin-400-italic.woff2
+│   │   │   ├── roboto-mono-latin-400-normal.woff2
+│   │   │   └── roboto-mono-latin-700-normal.woff2
+│   │   ├── forms.Cw27HY3t.js
+│   │   ├── forms.Cw27HY3t.js.gz
+│   │   ├── fortran.svg
+│   │   ├── framer-motion.CaFwbiSW.js
+│   │   ├── framer-motion.CaFwbiSW.js.gz
+│   │   ├── google-palm.svg
+│   │   ├── google.svg
+│   │   ├── groq.png
+│   │   ├── headlessui.DYtXCVAm.js
+│   │   ├── headlessui.DYtXCVAm.js.gz
+│   │   ├── http-client.CQqmmRHz.js
+│   │   ├── http-client.CQqmmRHz.js.gz
+│   │   ├── huggingface.svg
+│   │   ├── i18n.DZgiOjEX.js
+│   │   ├── i18n.DZgiOjEX.js.gz
+│   │   ├── icon-192x192.png
+│   │   ├── index.B9NkVUc9.js
+│   │   ├── index.B9NkVUc9.js.gz
+│   │   ├── index.DL_JI6Ax.css
+│   │   ├── index.DL_JI6Ax.css.gz
+│   │   ├── locales.CBTkiWbI.js
+│   │   ├── locales.CBTkiWbI.js.gz
+│   │   ├── logo.svg
+│   │   ├── markdown_highlight.Dt5gy-Cs.js
+│   │   ├── markdown_highlight.Dt5gy-Cs.js.gz
+│   │   ├── markdown-processing.DXoOH7Uu.js
+│   │   ├── markdown-processing.DXoOH7Uu.js.gz
+│   │   ├── maskable-icon.png
+│   │   ├── math-katex.DAKDMjqk.css
+│   │   ├── math-katex.DAKDMjqk.css.gz
+│   │   ├── math-katex.DxUdIsOj.js
+│   │   ├── math-katex.DxUdIsOj.js.gz
+│   │   ├── mistral.png
+│   │   ├── mlx.png
+│   │   ├── nodedotjs.svg
+│   │   ├── ollama.png
+│   │   ├── openai.svg
+│   │   ├── openweather.png
+│   │   ├── radix-ui.CJRaTWD5.js
+│   │   ├── radix-ui.CJRaTWD5.js.gz
+│   │   ├── react-interactions.WwC89Yba.js
+│   │   ├── react-interactions.WwC89Yba.js.gz
+│   │   ├── routing.DAHTuRqs.js
+│   │   ├── sandpack.DT05W05w.js
+│   │   ├── sandpack.DT05W05w.js.gz
+│   │   ├── security-ui.BFAK-dNp.js
+│   │   ├── security-ui.BFAK-dNp.js.gz
+│   │   ├── silence.mp3
+│   │   ├── tanstack-vendor.2VW9EWhE.js
+│   │   ├── tanstack-vendor.2VW9EWhE.js.gz
+│   │   ├── together.png
+│   │   ├── tt.mp4
+│   │   ├── tty.mp4
+│   │   ├── unify.webp
+│   │   ├── utilities.Cf0FdUdN.js
+│   │   ├── utilities.Cf0FdUdN.js.gz
+│   │   ├── validation.DLKJsZnM.js
+│   │   ├── validation.DLKJsZnM.js.gz
+│   │   ├── vendor.CyEJK3cZ.js
+│   │   ├── vendor.CyEJK3cZ.js.gz
+│   │   ├── virtualization.CctcN_Dq.js
+│   │   ├── virtualization.CctcN_Dq.js.gz
+│   │   └── web-browser.svg
+│   ├── index.html
+│   ├── manifest.webmanifest
+│   ├── registerSW.js
+│   ├── robots.txt
+│   ├── sw.js
+│   └── workbox-4c320e2c.js
+├── index.html
+├── jest.config.cjs
+├── nginx.conf
+├── package.json
+├── postcss.config.cjs
+├── project-structure.txt
+├── public
+│   ├── assets
+│   │   ├── anyscale.png
+│   │   ├── apipie.png
+│   │   ├── apple-touch-icon-180x180.png
+│   │   ├── bingai-jb.png
+│   │   ├── bingai.png
+│   │   ├── cohere.png
+│   │   ├── c.svg
+│   │   ├── favicon-16x16.png
+│   │   ├── favicon-32x32.png
+│   │   ├── fireworks.png
+│   │   ├── fortran.svg
+│   │   ├── google-palm.svg
+│   │   ├── google.svg
+│   │   ├── groq.png
+│   │   ├── huggingface.svg
+│   │   ├── icon-192x192.png
+│   │   ├── logo.svg
+│   │   ├── maskable-icon.png
+│   │   ├── mistral.png
+│   │   ├── mlx.png
+│   │   ├── nodedotjs.svg
+│   │   ├── ollama.png
+│   │   ├── openai.svg
+│   │   ├── openweather.png
+│   │   ├── silence.mp3
+│   │   ├── together.png
+│   │   ├── tt.mp4
+│   │   ├── tty.mp4
+│   │   ├── unify.webp
+│   │   └── web-browser.svg
+│   ├── fonts
+│   │   ├── Inter-BoldItalic.woff2
+│   │   ├── Inter-Bold.woff2
+│   │   ├── Inter-Italic.woff2
+│   │   ├── Inter-Regular.woff2
+│   │   ├── Inter-SemiBoldItalic.woff2
+│   │   ├── Inter-SemiBold.woff2
+│   │   ├── roboto-mono-latin-400-italic.woff2
+│   │   ├── roboto-mono-latin-400-normal.woff2
+│   │   └── roboto-mono-latin-700-normal.woff2
+│   └── robots.txt
+├── scripts
+│   └── post-build.cjs
+├── src
+│   ├── a11y
+│   │   ├── Announcer.tsx
+│   │   ├── index.ts
+│   │   ├── LiveAnnouncer.tsx
+│   │   ├── LiveMessage.tsx
+│   │   ├── LiveMessenger.tsx
+│   │   └── MessageBlock.tsx
+│   ├── App.jsx
+│   ├── common
+│   │   ├── a11y.ts
+│   │   ├── artifacts.ts
+│   │   ├── index.ts
+│   │   ├── mcp.ts
+│   │   ├── menus.ts
+│   │   ├── selector.ts
+│   │   ├── tools.ts
+│   │   └── types.ts
+│   ├── components
+│   │   ├── Artifacts
+│   │   │   ├── ArtifactButton.tsx
+│   │   │   ├── ArtifactCodeEditor.tsx
+│   │   │   ├── ArtifactPreview.tsx
+│   │   │   ├── Artifacts.tsx
+│   │   │   ├── ArtifactTabs.tsx
+│   │   │   ├── Artifact.tsx
+│   │   │   ├── Code.tsx
+│   │   │   ├── DownloadArtifact.tsx
+│   │   │   ├── Mermaid.tsx
+│   │   │   └── Thinking.tsx
+│   │   ├── Audio
+│   │   │   ├── TTS.tsx
+│   │   │   └── Voices.tsx
+│   │   ├── Auth
+│   │   │   ├── ApiErrorWatcher.tsx
+│   │   │   ├── AuthLayout.tsx
+│   │   │   ├── BlinkAnimation.tsx
+│   │   │   ├── ErrorMessage.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── LoginForm.tsx
+│   │   │   ├── Login.tsx
+│   │   │   ├── Registration.tsx
+│   │   │   ├── RequestPasswordReset.tsx
+│   │   │   ├── ResetPassword.tsx
+│   │   │   ├── SocialButton.tsx
+│   │   │   ├── SocialLoginRender.tsx
+│   │   │   ├── __tests__
+│   │   │   │   ├── LoginForm.spec.tsx
+│   │   │   │   ├── Login.spec.tsx
+│   │   │   │   └── Registration.spec.tsx
+│   │   │   ├── TwoFactorScreen.tsx
+│   │   │   └── VerifyEmail.tsx
+│   │   ├── Banners
+│   │   │   ├── Banner.tsx
+│   │   │   └── index.ts
+│   │   ├── Chat
+│   │   │   ├── ChatView.tsx
+│   │   │   ├── ExportAndShareMenu.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   ├── Header.tsx
+│   │   │   ├── Input
+│   │   │   │   ├── ActiveSetting.tsx
+│   │   │   │   ├── AudioRecorder.tsx
+│   │   │   │   ├── BadgeRow.tsx
+│   │   │   │   ├── ChatForm.tsx
+│   │   │   │   ├── CircleRender.tsx
+│   │   │   │   ├── CollapseChat.tsx
+│   │   │   │   ├── ConversationStarters.tsx
+│   │   │   │   ├── EditBadges.tsx
+│   │   │   │   ├── Files
+│   │   │   │   │   ├── AttachFileChat.tsx
+│   │   │   │   │   ├── AttachFileMenu.tsx
+│   │   │   │   │   ├── AttachFile.tsx
+│   │   │   │   │   ├── DragDropModal.tsx
+│   │   │   │   │   ├── DragDropOverlay.tsx
+│   │   │   │   │   ├── DragDropWrapper.tsx
+│   │   │   │   │   ├── FileContainer.tsx
+│   │   │   │   │   ├── FileFormChat.tsx
+│   │   │   │   │   ├── FilePreview.tsx
+│   │   │   │   │   ├── FileRow.tsx
+│   │   │   │   │   ├── FilesView.tsx
+│   │   │   │   │   ├── FileUpload.tsx
+│   │   │   │   │   ├── ImagePreview.tsx
+│   │   │   │   │   ├── Image.tsx
+│   │   │   │   │   ├── ProgressCircle.tsx
+│   │   │   │   │   ├── RemoveFile.tsx
+│   │   │   │   │   ├── SourceIcon.tsx
+│   │   │   │   │   └── Table
+│   │   │   │   │       ├── Columns.tsx
+│   │   │   │   │       ├── DataTable.tsx
+│   │   │   │   │       ├── fakeData.ts
+│   │   │   │   │       ├── index.ts
+│   │   │   │   │       ├── SortFilterHeader.tsx
+│   │   │   │   │       └── TemplateTable.tsx
+│   │   │   │   ├── HeaderOptions.tsx
+│   │   │   │   ├── MCPSelect.tsx
+│   │   │   │   ├── MentionItem.tsx
+│   │   │   │   ├── Mention.tsx
+│   │   │   │   ├── OptionsPopover.tsx
+│   │   │   │   ├── PopoverButtons.tsx
+│   │   │   │   ├── SendButton.tsx
+│   │   │   │   ├── StopButton.tsx
+│   │   │   │   ├── StreamAudio.tsx
+│   │   │   │   ├── TextareaHeader.tsx
+│   │   │   │   └── WebSearch.tsx
+│   │   │   ├── Landing.tsx
+│   │   │   ├── Menus
+│   │   │   │   ├── Endpoints
+│   │   │   │   │   ├── components
+│   │   │   │   │   │   ├── EndpointItem.tsx
+│   │   │   │   │   │   ├── EndpointModelItem.tsx
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── ModelSpecItem.tsx
+│   │   │   │   │   │   ├── SearchResults.tsx
+│   │   │   │   │   │   └── SpecIcon.tsx
+│   │   │   │   │   ├── CustomMenu.tsx
+│   │   │   │   │   ├── DialogManager.tsx
+│   │   │   │   │   ├── ModelSelectorContext.tsx
+│   │   │   │   │   ├── ModelSelector.tsx
+│   │   │   │   │   └── utils.ts
+│   │   │   │   ├── HeaderNewChat.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── Models
+│   │   │   │   │   └── fakeData.ts
+│   │   │   │   ├── OpenSidebar.tsx
+│   │   │   │   └── UI
+│   │   │   │       ├── index.ts
+│   │   │   │       ├── MenuItem.tsx
+│   │   │   │       ├── MenuSeparator.tsx
+│   │   │   │       └── TitleButton.tsx
+│   │   │   ├── Messages
+│   │   │   │   ├── Content
+│   │   │   │   │   ├── ActionIcon.tsx
+│   │   │   │   │   ├── CancelledIcon.tsx
+│   │   │   │   │   ├── CodeAnalyze.tsx
+│   │   │   │   │   ├── Container.tsx
+│   │   │   │   │   ├── ContentParts.tsx
+│   │   │   │   │   ├── DialogImage.tsx
+│   │   │   │   │   ├── EditMessage.tsx
+│   │   │   │   │   ├── Files.tsx
+│   │   │   │   │   ├── FinishedIcon.tsx
+│   │   │   │   │   ├── ImageGen.tsx
+│   │   │   │   │   ├── Image.tsx
+│   │   │   │   │   ├── InProgressCall.tsx
+│   │   │   │   │   ├── MarkdownLite.tsx
+│   │   │   │   │   ├── Markdown.tsx
+│   │   │   │   │   ├── MessageContent.tsx
+│   │   │   │   │   ├── Parts
+│   │   │   │   │   │   ├── Attachment.tsx
+│   │   │   │   │   │   ├── EditTextPart.tsx
+│   │   │   │   │   │   ├── EmptyText.tsx
+│   │   │   │   │   │   ├── ExecuteCode.tsx
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── LogContent.tsx
+│   │   │   │   │   │   ├── LogLink.tsx
+│   │   │   │   │   │   ├── OpenAIImageGen
+│   │   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   │   ├── OpenAIImageGen.tsx
+│   │   │   │   │   │   │   └── ProgressText.tsx
+│   │   │   │   │   │   ├── Reasoning.tsx
+│   │   │   │   │   │   ├── Stdout.tsx
+│   │   │   │   │   │   └── Text.tsx
+│   │   │   │   │   ├── Part.tsx
+│   │   │   │   │   ├── ProgressCircle.tsx
+│   │   │   │   │   ├── ProgressText.tsx
+│   │   │   │   │   ├── RetrievalCall.tsx
+│   │   │   │   │   ├── RetrievalIcon.tsx
+│   │   │   │   │   ├── SearchContent.tsx
+│   │   │   │   │   ├── ToolCallInfo.tsx
+│   │   │   │   │   ├── ToolCall.tsx
+│   │   │   │   │   ├── WebSearch.tsx
+│   │   │   │   │   └── WrenchIcon.tsx
+│   │   │   │   ├── Feedback.tsx
+│   │   │   │   ├── Fork.tsx
+│   │   │   │   ├── HoverButtons.tsx
+│   │   │   │   ├── MessageAudio.tsx
+│   │   │   │   ├── MessageIcon.tsx
+│   │   │   │   ├── MessageParts.tsx
+│   │   │   │   ├── MessagesView.tsx
+│   │   │   │   ├── Message.tsx
+│   │   │   │   ├── MinimalHoverButtons.tsx
+│   │   │   │   ├── MinimalMessages.tsx
+│   │   │   │   ├── MultiMessage.tsx
+│   │   │   │   ├── SearchButtons.tsx
+│   │   │   │   ├── SearchMessage.tsx
+│   │   │   │   ├── SiblingSwitch.tsx
+│   │   │   │   ├── SubRow.tsx
+│   │   │   │   └── ui
+│   │   │   │       ├── MessageRender.tsx
+│   │   │   │       └── PlaceholderRow.tsx
+│   │   │   ├── Presentation.tsx
+│   │   │   └── TemporaryChat.tsx
+│   │   ├── Conversations
+│   │   │   ├── Conversations.tsx
+│   │   │   ├── ConvoLink.tsx
+│   │   │   ├── ConvoOptions
+│   │   │   │   ├── ConvoOptions.tsx
+│   │   │   │   ├── DeleteButton.tsx
+│   │   │   │   ├── index.js
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── ShareButton.tsx
+│   │   │   │   └── SharedLinkButton.tsx
+│   │   │   ├── Convo.tsx
+│   │   │   ├── HoverToggle.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── Pages.tsx
+│   │   │   ├── RenameForm.tsx
+│   │   │   └── ToggleContext.ts
+│   │   ├── Endpoints
+│   │   │   ├── AlternativeSettings.tsx
+│   │   │   ├── ConvoIcon.tsx
+│   │   │   ├── ConvoIconURL.tsx
+│   │   │   ├── EndpointIcon.tsx
+│   │   │   ├── EndpointSettings.tsx
+│   │   │   ├── Icon.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── MessageEndpointIcon.tsx
+│   │   │   ├── MinimalIcon.tsx
+│   │   │   ├── SaveAsPresetDialog.tsx
+│   │   │   ├── Settings
+│   │   │   │   ├── Advanced.tsx
+│   │   │   │   ├── Anthropic.tsx
+│   │   │   │   ├── Examples.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── MultiView
+│   │   │   │   │   └── index.ts
+│   │   │   │   ├── OptionHover.tsx
+│   │   │   │   └── settings.ts
+│   │   │   └── URLIcon.tsx
+│   │   ├── Files
+│   │   │   ├── ActionButton.tsx
+│   │   │   ├── DeleteIconButton.tsx
+│   │   │   ├── FileDashboardView.tsx
+│   │   │   ├── FileList
+│   │   │   │   ├── DataTableFilePreview.tsx
+│   │   │   │   ├── DataTableFile.tsx
+│   │   │   │   ├── EmptyFilePreview.tsx
+│   │   │   │   ├── FileListItem2.tsx
+│   │   │   │   ├── FileListItem.tsx
+│   │   │   │   ├── FileList.tsx
+│   │   │   │   ├── FilePreview.tsx
+│   │   │   │   ├── FileSidePanel.tsx
+│   │   │   │   ├── FileTableColumns.tsx
+│   │   │   │   ├── UploadFileButton.tsx
+│   │   │   │   └── UploadFileModal.tsx
+│   │   │   ├── FilesListView.tsx
+│   │   │   ├── FilesSectionSelector.tsx
+│   │   │   ├── VectorStore
+│   │   │   │   ├── EmptyVectorStorePreview.tsx
+│   │   │   │   ├── VectorStoreButton.tsx
+│   │   │   │   ├── VectorStoreFilter.tsx
+│   │   │   │   ├── VectorStoreListItem.tsx
+│   │   │   │   ├── VectorStoreList.tsx
+│   │   │   │   ├── VectorStorePreview.tsx
+│   │   │   │   └── VectorStoreSidePanel.tsx
+│   │   │   └── VectorStoreView.tsx
+│   │   ├── index.ts
+│   │   ├── Input
+│   │   │   ├── Generations
+│   │   │   │   ├── Button.tsx
+│   │   │   │   ├── Regenerate.tsx
+│   │   │   │   ├── Stop.tsx
+│   │   │   │   └── __tests__
+│   │   │   │       ├── Button.spec.tsx
+│   │   │   │       ├── Regenerate.spec.tsx
+│   │   │   │       └── Stop.spec.tsx
+│   │   │   ├── ModelSelect
+│   │   │   │   ├── Anthropic.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── ModelSelect.tsx
+│   │   │   │   └── options.ts
+│   │   │   └── SetKeyDialog
+│   │   │       ├── CustomEndpoint.tsx
+│   │   │       ├── GoogleConfig.tsx
+│   │   │       ├── HelpText.tsx
+│   │   │       ├── index.ts
+│   │   │       ├── InputWithLabel.tsx
+│   │   │       ├── OpenAIConfig.tsx
+│   │   │       ├── OtherConfig.tsx
+│   │   │       └── SetKeyDialog.tsx
+│   │   ├── Messages
+│   │   │   ├── Content
+│   │   │   │   ├── CodeBlock.tsx
+│   │   │   │   ├── Container.tsx
+│   │   │   │   ├── Error.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── Plugin.tsx
+│   │   │   │   ├── ResultSwitcher.tsx
+│   │   │   │   └── SubRow.tsx
+│   │   │   ├── ContentRender.tsx
+│   │   │   ├── MessageContent.tsx
+│   │   │   └── ScrollToBottom.tsx
+│   │   ├── Nav
+│   │   │   ├── AccountSettings.tsx
+│   │   │   ├── ExportConversation
+│   │   │   │   ├── ExportModal.tsx
+│   │   │   │   └── index.ts
+│   │   │   ├── index.ts
+│   │   │   ├── MobileNav.tsx
+│   │   │   ├── NavLink.tsx
+│   │   │   ├── NavToggle.tsx
+│   │   │   ├── Nav.tsx
+│   │   │   ├── NewChat.tsx
+│   │   │   ├── SearchBar.tsx
+│   │   │   ├── SettingsTabs
+│   │   │   │   ├── Account
+│   │   │   │   │   ├── Account.tsx
+│   │   │   │   │   ├── Avatar.tsx
+│   │   │   │   │   ├── BackupCodesItem.tsx
+│   │   │   │   │   ├── DeleteAccount.tsx
+│   │   │   │   │   ├── DisableTwoFactorToggle.tsx
+│   │   │   │   │   ├── DisplayUsernameMessages.tsx
+│   │   │   │   │   ├── TwoFactorAuthentication.tsx
+│   │   │   │   │   └── TwoFactorPhases
+│   │   │   │   │       ├── BackupPhase.tsx
+│   │   │   │   │       ├── DisablePhase.tsx
+│   │   │   │   │       ├── index.ts
+│   │   │   │   │       ├── QRPhase.tsx
+│   │   │   │   │       ├── SetupPhase.tsx
+│   │   │   │   │       └── VerifyPhase.tsx
+│   │   │   │   ├── Balance
+│   │   │   │   │   ├── AutoRefillSettings.tsx
+│   │   │   │   │   ├── Balance.tsx
+│   │   │   │   │   └── TokenCreditsItem.tsx
+│   │   │   │   ├── Beta
+│   │   │   │   │   ├── Beta.tsx
+│   │   │   │   │   ├── ChatBadges.tsx
+│   │   │   │   │   └── CodeArtifacts.tsx
+│   │   │   │   ├── Chat
+│   │   │   │   │   ├── ChatDirection.tsx
+│   │   │   │   │   ├── Chat.tsx
+│   │   │   │   │   ├── FontSizeSelector.tsx
+│   │   │   │   │   ├── ForkSettings.tsx
+│   │   │   │   │   ├── SaveBadgesState.tsx
+│   │   │   │   │   └── ShowThinking.tsx
+│   │   │   │   ├── Commands
+│   │   │   │   │   ├── AtCommandSwitch.tsx
+│   │   │   │   │   ├── Commands.tsx
+│   │   │   │   │   ├── PlusCommandSwitch.tsx
+│   │   │   │   │   └── SlashCommandSwitch.tsx
+│   │   │   │   ├── DangerButton.tsx
+│   │   │   │   ├── Data
+│   │   │   │   │   ├── ClearChats.tsx
+│   │   │   │   │   ├── Data.tsx
+│   │   │   │   │   ├── DeleteCache.tsx
+│   │   │   │   │   ├── ImportConversations.tsx
+│   │   │   │   │   ├── RevokeAllKeys.tsx
+│   │   │   │   │   ├── RevokeKeysButton.tsx
+│   │   │   │   │   └── SharedLinks.tsx
+│   │   │   │   ├── General
+│   │   │   │   │   ├── ArchivedChatsTable.tsx
+│   │   │   │   │   ├── ArchivedChats.tsx
+│   │   │   │   │   ├── General.tsx
+│   │   │   │   │   ├── LangSelector.spec.tsx
+│   │   │   │   │   └── ThemeSelector.spec.tsx
+│   │   │   │   ├── HoverCardSettings.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── Personalization.tsx
+│   │   │   │   ├── Speech
+│   │   │   │   │   ├── ConversationModeSwitch.spec.tsx
+│   │   │   │   │   ├── ConversationModeSwitch.tsx
+│   │   │   │   │   ├── Speech.tsx
+│   │   │   │   │   ├── STT
+│   │   │   │   │   │   ├── AutoSendTextSelector.tsx
+│   │   │   │   │   │   ├── AutoTranscribeAudioSwitch.tsx
+│   │   │   │   │   │   ├── DecibelSelector.tsx
+│   │   │   │   │   │   ├── EngineSTTDropdown.tsx
+│   │   │   │   │   │   ├── index.ts
+│   │   │   │   │   │   ├── LanguageSTTDropdown.tsx
+│   │   │   │   │   │   ├── SpeechToTextSwitch.tsx
+│   │   │   │   │   │   └── __tests__
+│   │   │   │   │   │       ├── AutoTranscribeAudioSwitch.spec.tsx
+│   │   │   │   │   │       └── SpeechToTextSwitch.spec.tsx
+│   │   │   │   │   └── TTS
+│   │   │   │   │       ├── AutomaticPlaybackSwitch.tsx
+│   │   │   │   │       ├── CacheTTSSwitch.tsx
+│   │   │   │   │       ├── CloudBrowserVoicesSwitch.tsx
+│   │   │   │   │       ├── EngineTTSDropdown.tsx
+│   │   │   │   │       ├── index.ts
+│   │   │   │   │       ├── PlaybackRate.tsx
+│   │   │   │   │       ├── __tests__
+│   │   │   │   │       │   ├── AutomaticPlaybackSwitch.spec.tsx
+│   │   │   │   │       │   ├── CacheTTSSwitch.spec.tsx
+│   │   │   │   │       │   ├── CloudBrowserVoicesSwitch.spec.tsx
+│   │   │   │   │       │   └── TextToSpeechSwitch.spec.tsx
+│   │   │   │   │       ├── TextToSpeechSwitch.tsx
+│   │   │   │   │       └── VoiceDropdown.tsx
+│   │   │   │   └── ToggleSwitch.tsx
+│   │   │   └── Settings.tsx
+│   │   ├── Share
+│   │   │   ├── MessageIcon.tsx
+│   │   │   ├── MessagesView.tsx
+│   │   │   ├── Message.tsx
+│   │   │   ├── MultiMessage.tsx
+│   │   │   └── ShareView.tsx
+│   │   ├── SidePanel
+│   │   │   ├── data.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── Nav.tsx
+│   │   │   ├── Parameters
+│   │   │   │   ├── components.tsx
+│   │   │   │   ├── DynamicCheckbox.tsx
+│   │   │   │   ├── DynamicCombobox.tsx
+│   │   │   │   ├── DynamicDropdown.tsx
+│   │   │   │   ├── DynamicInput.tsx
+│   │   │   │   ├── DynamicSlider.tsx
+│   │   │   │   ├── DynamicSwitch.tsx
+│   │   │   │   ├── DynamicTags.tsx
+│   │   │   │   ├── DynamicTextarea.tsx
+│   │   │   │   ├── index.ts
+│   │   │   │   ├── OptionHover.tsx
+│   │   │   │   └── Panel.tsx
+│   │   │   ├── SidePanelGroup.tsx
+│   │   │   └── SidePanel.tsx
+│   │   ├── svg
+│   │   │   ├── AnthropicIcon.tsx
+│   │   │   ├── AnthropicMinimalIcon.tsx
+│   │   │   ├── AppleIcon.tsx
+│   │   │   ├── ArchiveIcon.tsx
+│   │   │   ├── AssistantIcon.tsx
+│   │   │   ├── AttachmentIcon.tsx
+│   │   │   ├── AzureMinimalIcon.tsx
+│   │   │   ├── BedrockIcon.tsx
+│   │   │   ├── BirthdayIcon.tsx
+│   │   │   ├── Blocks.tsx
+│   │   │   ├── CautionIcon.tsx
+│   │   │   ├── ChatGPTMinimalIcon.tsx
+│   │   │   ├── ChatIcon.tsx
+│   │   │   ├── CheckMark.tsx
+│   │   │   ├── CircleHelpIcon.tsx
+│   │   │   ├── Clipboard.tsx
+│   │   │   ├── CodeyIcon.tsx
+│   │   │   ├── ContinueIcon.tsx
+│   │   │   ├── ConvoIcon.tsx
+│   │   │   ├── CrossIcon.tsx
+│   │   │   ├── CustomMinimalIcon.tsx
+│   │   │   ├── DarkModeIcon.tsx
+│   │   │   ├── DataIcon.tsx
+│   │   │   ├── DiscordIcon.tsx
+│   │   │   ├── DislikeIcon.tsx
+│   │   │   ├── DotsIcon.tsx
+│   │   │   ├── EditIcon.tsx
+│   │   │   ├── ExperimentIcon.tsx
+│   │   │   ├── FacebookIcon.tsx
+│   │   │   ├── Files
+│   │   │   │   ├── CodePaths.tsx
+│   │   │   │   ├── FileIcon.tsx
+│   │   │   │   ├── FilePaths.tsx
+│   │   │   │   ├── SheetPaths.tsx
+│   │   │   │   └── TextPaths.tsx
+│   │   │   ├── GearIcon.tsx
+│   │   │   ├── GeminiIcon.tsx
+│   │   │   ├── GithubIcon.tsx
+│   │   │   ├── GoogleIconChat.tsx
+│   │   │   ├── GoogleIcon.tsx
+│   │   │   ├── GoogleMinimalIcon.tsx
+│   │   │   ├── GPTIcon.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── LightModeIcon.tsx
+│   │   │   ├── LightningIcon.tsx
+│   │   │   ├── LikeIcon.tsx
+│   │   │   ├── LinkIcon.tsx
+│   │   │   ├── ListeningIcon.tsx
+│   │   │   ├── LockIcon.tsx
+│   │   │   ├── LogOutIcon.tsx
+│   │   │   ├── MCPIcon.tsx
+│   │   │   ├── MessagesSquared.tsx
+│   │   │   ├── MinimalPlugin.tsx
+│   │   │   ├── MobileSidebar.tsx
+│   │   │   ├── NewChatIcon.tsx
+│   │   │   ├── OpenAIMinimalIcon.tsx
+│   │   │   ├── OpenIDIcon.tsx
+│   │   │   ├── PaLMIcon.tsx
+│   │   │   ├── PaLMinimalIcon.tsx
+│   │   │   ├── PersonalizationIcon.tsx
+│   │   │   ├── PinIcon.tsx
+│   │   │   ├── Plugin.tsx
+│   │   │   ├── RegenerateIcon.tsx
+│   │   │   ├── RenameIcon.tsx
+│   │   │   ├── SamlIcon.tsx
+│   │   │   ├── SaveIcon.tsx
+│   │   │   ├── SendIcon.tsx
+│   │   │   ├── SendMessageIcon.tsx
+│   │   │   ├── Sidebar.tsx
+│   │   │   ├── Sparkles.tsx
+│   │   │   ├── SpeechIcon.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   ├── SquirclePlusIcon.tsx
+│   │   │   ├── StopGeneratingIcon.tsx
+│   │   │   ├── SunIcon.tsx
+│   │   │   ├── SwitchIcon.tsx
+│   │   │   ├── ThumbDownIcon.tsx
+│   │   │   ├── ThumbUpIcon.tsx
+│   │   │   ├── TrashIcon.tsx
+│   │   │   ├── UserIcon.tsx
+│   │   │   ├── VolumeIcon.tsx
+│   │   │   ├── VolumeMuteIcon.tsx
+│   │   │   └── XAIcon.tsx
+│   │   ├── ui
+│   │   │   ├── Accordion.tsx
+│   │   │   ├── AlertDialog.tsx
+│   │   │   ├── AnimatedSearchInput.tsx
+│   │   │   ├── AnimatedTabs.css
+│   │   │   ├── AnimatedTabs.tsx
+│   │   │   ├── ApiKeyDialog.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   ├── Breadcrumb.tsx
+│   │   │   ├── Button.tsx
+│   │   │   ├── CheckboxButton.tsx
+│   │   │   ├── Checkbox.tsx
+│   │   │   ├── Collapsible.tsx
+│   │   │   ├── Combobox.tsx
+│   │   │   ├── ControlCombobox.tsx
+│   │   │   ├── DataTableColumnHeader.tsx
+│   │   │   ├── DataTable.tsx
+│   │   │   ├── DelayedRender.tsx
+│   │   │   ├── DialogTemplate.spec.tsx
+│   │   │   ├── DialogTemplate.tsx
+│   │   │   ├── Dialog.tsx
+│   │   │   ├── DropdownMenu.tsx
+│   │   │   ├── DropdownNoState.tsx
+│   │   │   ├── DropdownPopup.tsx
+│   │   │   ├── Dropdown.tsx
+│   │   │   ├── FileUpload.tsx
+│   │   │   ├── FormInput.tsx
+│   │   │   ├── HoverCard.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── InputCombobox.tsx
+│   │   │   ├── InputNumber.tsx
+│   │   │   ├── InputOTP.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── InputWithDropDown.tsx
+│   │   │   ├── Label.tsx
+│   │   │   ├── MCPIcon.tsx
+│   │   │   ├── ModelParameters.tsx
+│   │   │   ├── MultiSearch.tsx
+│   │   │   ├── MultiSelectDropDown.tsx
+│   │   │   ├── MultiSelectPop.tsx
+│   │   │   ├── MultiSelect.tsx
+│   │   │   ├── OGDialogTemplate.tsx
+│   │   │   ├── OriginalDialog.tsx
+│   │   │   ├── Pagination.tsx
+│   │   │   ├── PixelCard.tsx
+│   │   │   ├── Progress.tsx
+│   │   │   ├── QuestionMark.tsx
+│   │   │   ├── Resizable.tsx
+│   │   │   ├── SelectDropDownPop.tsx
+│   │   │   ├── SelectDropDown.tsx
+│   │   │   ├── Select.tsx
+│   │   │   ├── Separator.tsx
+│   │   │   ├── Skeleton.tsx
+│   │   │   ├── Slider.tsx
+│   │   │   ├── SplitText.spec.tsx
+│   │   │   ├── SplitText.tsx
+│   │   │   ├── Switch.tsx
+│   │   │   ├── Table.tsx
+│   │   │   ├── Tabs.tsx
+│   │   │   ├── Tag.tsx
+│   │   │   ├── TermsAndConditionsModal.tsx
+│   │   │   ├── TextareaAutosize.tsx
+│   │   │   ├── Textarea.tsx
+│   │   │   ├── ThemeSelector.tsx
+│   │   │   ├── Toast.tsx
+│   │   │   └── Tooltip.tsx
+│   │   └── Web
+│   │       ├── Citation.tsx
+│   │       ├── Context.tsx
+│   │       ├── index.ts
+│   │       ├── plugin.ts
+│   │       ├── SourceHovercard.tsx
+│   │       ├── Sources.tsx
+│   │       └── types.ts
+│   ├── data-provider
+│   │   ├── Auth
+│   │   │   ├── index.ts
+│   │   │   ├── mutations.ts
+│   │   │   └── queries.ts
+│   │   ├── connection.ts
+│   │   ├── Endpoints
+│   │   │   ├── index.ts
+│   │   │   └── queries.ts
+│   │   ├── Files
+│   │   │   ├── index.ts
+│   │   │   ├── mutations.ts
+│   │   │   └── queries.ts
+│   │   ├── index.ts
+│   │   ├── Messages
+│   │   │   ├── index.ts
+│   │   │   ├── mutations.ts
+│   │   │   └── queries.ts
+│   │   ├── Misc
+│   │   │   ├── index.ts
+│   │   │   └── queries.ts
+│   │   ├── mutations.ts
+│   │   ├── queries.ts
+│   │   ├── roles.ts
+│   │   ├── tags.ts
+│   │   ├── __tests__
+│   │   │   ├── connection.test.ts
+│   │   │   └── memories.test.ts
+│   │   └── Tools
+│   │       ├── index.ts
+│   │       ├── mutations.ts
+│   │       └── queries.ts
+│   ├── hooks
+│   │   ├── ApiErrorBoundaryContext.tsx
+│   │   ├── Artifacts
+│   │   │   ├── useArtifactProps.ts
+│   │   │   ├── useArtifacts.ts
+│   │   │   └── useAutoScroll.ts
+│   │   ├── Audio
+│   │   │   ├── index.ts
+│   │   │   ├── MediaSourceAppender.ts
+│   │   │   ├── useAudioRef.ts
+│   │   │   ├── useCustomAudioRef.ts
+│   │   │   ├── usePauseGlobalAudio.ts
+│   │   │   ├── useTTSBrowser.ts
+│   │   │   └── useTTSExternal.ts
+│   │   ├── AuthContext.tsx
+│   │   ├── Chat
+│   │   │   ├── index.ts
+│   │   │   ├── __tests__
+│   │   │   │   └── useFocusChatEffect.spec.tsx
+│   │   │   ├── useAddedHelpers.ts
+│   │   │   ├── useAddedResponse.ts
+│   │   │   ├── useChatFunctions.ts
+│   │   │   ├── useChatHelpers.ts
+│   │   │   ├── useFocusChatEffect.ts
+│   │   │   └── useIdChangeEffect.ts
+│   │   ├── Config
+│   │   │   ├── index.ts
+│   │   │   ├── useAppStartup.ts
+│   │   │   ├── useClearStates.ts
+│   │   │   ├── useConfigOverride.ts
+│   │   │   └── useSpeechSettingsInit.ts
+│   │   ├── Conversations
+│   │   │   ├── index.ts
+│   │   │   ├── useDebouncedInput.ts
+│   │   │   ├── useDefaultConvo.ts
+│   │   │   ├── useExportConversation.ts
+│   │   │   ├── useGenerateConvo.ts
+│   │   │   ├── useGetSender.ts
+│   │   │   ├── useNavigateToConvo.tsx
+│   │   │   ├── useParameterEffects.ts
+│   │   │   ├── usePresetIndexOptions.ts
+│   │   │   ├── usePresets.ts
+│   │   │   ├── useSearchEnabled.ts
+│   │   │   ├── useSetIndexOptions.ts
+│   │   │   └── useUpdateTagsInConvo.ts
+│   │   ├── Endpoint
+│   │   │   ├── Icons.tsx
+│   │   │   ├── index.ts
+│   │   │   ├── UnknownIcon.tsx
+│   │   │   ├── useEndpoints.ts
+│   │   │   ├── useKeyDialog.ts
+│   │   │   └── useSelectorEffects.ts
+│   │   ├── Files
+│   │   │   ├── index.ts
+│   │   │   ├── useDelayedUploadToast.ts
+│   │   │   ├── useDeleteFilesFromTable.tsx
+│   │   │   ├── useDragHelpers.ts
+│   │   │   ├── useFileDeletion.ts
+│   │   │   ├── useFileHandling.ts
+│   │   │   ├── useFileMap.ts
+│   │   │   ├── useSetFilesToDelete.ts
+│   │   │   └── useUpdateFiles.ts
+│   │   ├── Generic
+│   │   │   ├── index.ts
+│   │   │   └── useLazyEffect.ts
+│   │   ├── index.ts
+│   │   ├── Input
+│   │   │   ├── index.ts
+│   │   │   ├── useAutoSave.ts
+│   │   │   ├── useCombobox.ts
+│   │   │   ├── useDebounce.ts
+│   │   │   ├── useGetAudioSettings.ts
+│   │   │   ├── useHandleKeyUp.ts
+│   │   │   ├── useMentions.ts
+│   │   │   ├── useMultipleKeys.ts
+│   │   │   ├── useQueryParams.spec.ts
+│   │   │   ├── useQueryParams.ts
+│   │   │   ├── useRequiresKey.ts
+│   │   │   ├── useSelectMention.ts
+│   │   │   ├── useSpeechToTextBrowser.ts
+│   │   │   ├── useSpeechToTextExternal.ts
+│   │   │   ├── useSpeechToText.ts
+│   │   │   ├── useTextarea.ts
+│   │   │   ├── useTextToSpeechBrowser.ts
+│   │   │   ├── useTextToSpeechExternal.ts
+│   │   │   ├── useTextToSpeech.ts
+│   │   │   └── useUserKey.ts
+│   │   ├── Messages
+│   │   │   ├── index.ts
+│   │   │   ├── useAttachments.ts
+│   │   │   ├── useAvatar.ts
+│   │   │   ├── useBuildMessageTree.ts
+│   │   │   ├── useCopyToClipboard.spec.ts
+│   │   │   ├── useCopyToClipboard.ts
+│   │   │   ├── useMessageActions.tsx
+│   │   │   ├── useMessageHelpers.tsx
+│   │   │   ├── useMessageProcess.tsx
+│   │   │   ├── useMessageScrolling.ts
+│   │   │   ├── useProgress.ts
+│   │   │   ├── useSearchResultsByTurn.ts
+│   │   │   └── useSubmitMessage.ts
+│   │   ├── Nav
+│   │   │   ├── index.ts
+│   │   │   ├── useNavHelpers.ts
+│   │   │   ├── useNavScrolling.ts
+│   │   │   └── useSideNavLinks.ts
+│   │   ├── Roles
+│   │   │   ├── index.ts
+│   │   │   └── useHasAccess.ts
+│   │   ├── ScreenshotContext.tsx
+│   │   ├── SSE
+│   │   │   ├── index.ts
+│   │   │   ├── useAttachmentHandler.ts
+│   │   │   ├── useContentHandler.ts
+│   │   │   ├── useEventHandlers.ts
+│   │   │   ├── useSSE.ts
+│   │   │   └── useStepHandler.ts
+│   │   ├── ThemeContext.tsx
+│   │   ├── useChatBadges.ts
+│   │   ├── useDelayedRender.tsx
+│   │   ├── useDocumentTitle.ts
+│   │   ├── useGenerationsByLatest.ts
+│   │   ├── useLocalize.ts
+│   │   ├── useLocalStorageAlt.tsx
+│   │   ├── useLocalStorage.tsx
+│   │   ├── useMediaQuery.tsx
+│   │   ├── useNewConvo.ts
+│   │   ├── useOnClickOutside.ts
+│   │   ├── usePersonalizationAccess.ts
+│   │   ├── useScrollToRef.ts
+│   │   ├── useSearchApiKeyForm.ts
+│   │   ├── useTimeout.tsx
+│   │   └── useToast.ts
+│   ├── locales
+│   │   ├── ar
+│   │   │   └── translation.json
+│   │   ├── ca
+│   │   │   └── translation.json
+│   │   ├── cs
+│   │   │   └── translation.json
+│   │   ├── da
+│   │   │   └── translation.json
+│   │   ├── de
+│   │   │   └── translation.json
+│   │   ├── en
+│   │   │   └── translation.json
+│   │   ├── es
+│   │   │   └── translation.json
+│   │   ├── et
+│   │   │   └── translation.json
+│   │   ├── fa
+│   │   │   └── translation.json
+│   │   ├── fi
+│   │   │   └── translation.json
+│   │   ├── fr
+│   │   │   └── translation.json
+│   │   ├── he
+│   │   │   └── translation.json
+│   │   ├── hu
+│   │   │   └── translation.json
+│   │   ├── i18n.ts
+│   │   ├── id
+│   │   │   └── translation.json
+│   │   ├── it
+│   │   │   └── translation.json
+│   │   ├── ja
+│   │   │   └── translation.json
+│   │   ├── ka
+│   │   │   └── translation.json
+│   │   ├── ko
+│   │   │   └── translation.json
+│   │   ├── nl
+│   │   │   └── translation.json
+│   │   ├── pl
+│   │   │   └── translation.json
+│   │   ├── pt-BR
+│   │   │   └── translation.json
+│   │   ├── pt-PT
+│   │   │   └── translation.json
+│   │   ├── ru
+│   │   │   └── translation.json
+│   │   ├── sv
+│   │   │   └── translation.json
+│   │   ├── th
+│   │   │   └── translation.json
+│   │   ├── tr
+│   │   │   └── translation.json
+│   │   ├── Translation.spec.ts
+│   │   ├── vi
+│   │   │   └── translation.json
+│   │   ├── zh-Hans
+│   │   │   └── translation.json
+│   │   └── zh-Hant
+│   │       └── translation.json
+│   ├── main.jsx
+│   ├── mobile.css
+│   ├── Providers
+│   │   ├── AnnouncerContext.tsx
+│   │   ├── ArtifactContext.tsx
+│   │   ├── ChatContext.tsx
+│   │   ├── ChatFormContext.tsx
+│   │   ├── CodeBlockContext.tsx
+│   │   ├── CustomFormContext.tsx
+│   │   ├── DashboardContext.tsx
+│   │   ├── EditorContext.tsx
+│   │   ├── FileMapContext.tsx
+│   │   ├── index.ts
+│   │   ├── MessageContext.tsx
+│   │   ├── SearchContext.tsx
+│   │   ├── SetConvoContext.tsx
+│   │   ├── ShareContext.tsx
+│   │   ├── ToastContext.tsx
+│   │   └── ToolCallsMapContext.tsx
+│   ├── routes
+│   │   ├── ChatRoute.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── index.tsx
+│   │   ├── Layouts
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── DashBreadcrumb.tsx
+│   │   │   ├── Login.tsx
+│   │   │   └── Startup.tsx
+│   │   ├── Root.tsx
+│   │   ├── RouteErrorBoundary.tsx
+│   │   ├── Search.tsx
+│   │   ├── ShareRoute.tsx
+│   │   └── useAuthRedirect.ts
+│   ├── store
+│   │   ├── artifacts.ts
+│   │   ├── endpoints.ts
+│   │   ├── families.ts
+│   │   ├── index.ts
+│   │   ├── language.ts
+│   │   ├── misc.ts
+│   │   ├── preset.ts
+│   │   ├── search.ts
+│   │   ├── settings.ts
+│   │   ├── submission.ts
+│   │   ├── temporary.ts
+│   │   ├── text.ts
+│   │   ├── toast.ts
+│   │   ├── user.ts
+│   │   └── utils.ts
+│   ├── style.css
+│   ├── @types
+│   │   └── i18next.d.ts
+│   ├── utils
+│   │   ├── artifacts.ts
+│   │   ├── buildDefaultConvo.ts
+│   │   ├── buildTree.ts
+│   │   ├── citations.ts
+│   │   ├── cleanupPreset.ts
+│   │   ├── cn.ts
+│   │   ├── collection.ts
+│   │   ├── conversationTags.spec.ts
+│   │   ├── conversationTags.ts
+│   │   ├── convos.fakeData.ts
+│   │   ├── convos.spec.ts
+│   │   ├── convos.ts
+│   │   ├── createChatSearchParams.spec.ts
+│   │   ├── createChatSearchParams.ts
+│   │   ├── endpoints.spec.ts
+│   │   ├── endpoints.ts
+│   │   ├── files.ts
+│   │   ├── forms.tsx
+│   │   ├── getDefaultEndpoint.ts
+│   │   ├── getLoginError.ts
+│   │   ├── index.ts
+│   │   ├── json.ts
+│   │   ├── languages.ts
+│   │   ├── latex.spec.ts
+│   │   ├── latex.ts
+│   │   ├── localStorage.ts
+│   │   ├── logger.ts
+│   │   ├── map.ts
+│   │   ├── mermaid.ts
+│   │   ├── messages.ts
+│   │   ├── presets.ts
+│   │   ├── resetConvo.ts
+│   │   ├── scaleImage.ts
+│   │   ├── __tests__
+│   │   │   ├── cleanupPreset.test.ts
+│   │   │   └── presets.test.ts
+│   │   ├── textarea.ts
+│   │   └── theme.ts
+│   └── vite-env.d.ts
+├── tailwind.config.cjs
+├── tsconfig.json
+└── vite.config.ts
+
+129 directories, 985 files
